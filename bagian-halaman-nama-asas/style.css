@@ -1,0 +1,133 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d0f14; /* dark background */
+  padding: 20px;
+  color: #e5e5e5;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 26px;
+  background: #0f0f12;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+nav div {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+nav img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  transition: 0.3s ease;
+}
+
+nav img:hover {
+  transform: scale(1.07);
+  border-color: #47c8ff;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e6e6e6;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #47c8ff;
+  transform: translateY(-2px);
+}
+
+nav svg {
+  cursor: pointer;
+  color: #e6e6e6;
+  transition: 0.3s;
+}
+
+nav svg:hover {
+  transform: scale(1.15);
+  color: #47c8ff;
+}
+
+.container-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.7rem;
+  background-color: #1a1d24; /* dark container */
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.6);
+}
+
+.item {
+  padding: 15px;
+  background-color: #232830; /* dark card */
+  border-radius: 12px;
+  text-transform: capitalize;
+  font-weight: bold;
+  text-align: center;
+  font-size: 1rem;
+  color: #d7ffbc; /* soft green text */
+  transition: 0.3s ease;
+  border: 1px solid #2f3540;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+  background-color: #2b313c;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.item-1 {
+  grid-column: span 4;
+  background-color: #11141a;
+  color: #ffffff;
+  font-size: 1.3rem;
+  padding: 25px;
+  border: 1px solid #303640;
+}
+
+/* Responsive Tablet */
+@media (max-width: 768px) {
+  .container-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .item-1 {
+    grid-column: span 2;
+  }
+}
+
+/* Responsive HP */
+@media (max-width: 480px) {
+  .container-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item-1 {
+    grid-column: span 1;
+  }
+}
+
+/* Optional: Foto Profil */
+.profil {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}

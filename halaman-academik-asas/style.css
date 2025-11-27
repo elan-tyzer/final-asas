@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Geist", sans-serif;
+}
+
+body {
+  background: #0d0f12; /* Dark modern */
+  color: #e4e7eb;
+  line-height: 1.6;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 26px;
+  background: #0f0f12;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+nav div {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+nav img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  transition: 0.3s ease;
+}
+
+nav img:hover {
+  transform: scale(1.07);
+  border-color: #47c8ff;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e6e6e6;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #47c8ff;
+  transform: translateY(-2px);
+}
+
+nav svg {
+  cursor: pointer;
+  color: #e6e6e6;
+  transition: 0.3s;
+}
+
+nav svg:hover {
+  transform: scale(1.15);
+  color: #47c8ff;
+}
+
+:root {
+  --card-bg: #15181d;
+  --card-bg-2: #1b1e24;
+  --primary: #47c8ff;
+  --green: #67d46f;
+  --blue: #3399ff;
+  --yellow: #ffc233;
+  --shadow: rgba(0, 0, 0, 0.5) 0px 6px 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 1.2rem;
+  box-shadow: var(--shadow);
+  margin: 1rem auto;
+  width: 90%;
+  max-width: 900px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card .text h3 {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #f5f5f5;
+  font-weight: 700;
+}
+
+.hero__section {
+  display: grid;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.card_1 {
+  padding: 0.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.card_1 img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 18px;
+  box-shadow: rgba(71, 200, 255, 0.3) 0px 4px 16px;
+}
+
+.card_2 {
+  background: var(--card-bg-2);
+  text-align: center;
+}
+
+.card_2 h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+section h2 {
+  font-size: 1.4rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.real__section {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.progress-container {
+  background: #1a1d23;
+  padding: 1.3rem;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.progress-container h3 {
+  margin-bottom: 1.2rem;
+  font-size: 1.2rem;
+  color: #f5f5f5;
+  font-weight: 600;
+}
+.progress {
+  display: grid;
+  grid-template-columns: 80px 1fr 50px;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+
+.progress .label {
+  font-size: 0.9rem;
+  color: #cfcfcf;
+}
+
+.progress .bar {
+  background: #2a2d34;
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress .fill {
+  height: 100%;
+  width: 0%;
+  animation: fillAnim 3s forwards;
+}
+.p80 {
+  background: var(--primary);
+  --target: 80%;
+}
+.p65 {
+  background: var(--green);
+  --target: 65%;
+}
+.p90 {
+  background: var(--blue);
+  --target: 90%;
+}
+.p75 {
+  background: var(--yellow);
+  --target: 75%;
+}
+
+.progress .percent {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+}
+@keyframes fillAnim {
+  from {
+    width: 0%;
+  }
+  to {
+    width: var(--target);
+  }
+}
+.card_a h4,
+.card_a p,
+.card_a h5 {
+  color: #e4e7eb;
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+  .hero__section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 840px) {
+  .real__section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .real__section {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+footer {
+  background: #1b2a41;
+  color: #e6e6e6;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 15px;
+  margin-top: 40px;
+  border-top: 2px solid #4e6e9c;
+}
+
+footer p {
+  margin: 0;
+}
