@@ -1,177 +1,163 @@
-/* ===== RESET ===== */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Poppins", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background: #0d0d0f;
-    color: #e4e4e7;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    padding: 20px;
+  display: flex;
+  background: #0d0d0f;
+  color: #e4e4e7;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  min-height: 100vh;
 }
-
-/* ===== FORM WRAPPER ===== */
 #kontak {
-    width: 100%;
-    max-width: 400px;
-    background: #131316;
-    padding: 40px 30px;
-    border-radius: 18px;
-    box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
-    animation: fadeIn 0.8s ease;
+  background: #131316;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 18px;
+  padding: 40px 30px;
+  animation: fadeIn 0.8s ease;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
 }
 
 #kontak h2 {
-    text-align: center;
-    margin-bottom: 25px;
-    font-weight: 600;
-    color: #fff;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #fff;
+  font-weight: 600;
 }
 
-/* ===== FORM INPUT ===== */
 .form-group {
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 }
 
 label {
-    display: block;
-    margin-bottom: 6px;
-    font-size: 14px;
-    color: #c9c9ce;
+  margin-bottom: 6px;
+  display: block;
+  color: #c9c9ce;
+  font-size: 14px;
 }
 
 input {
-    width: 100%;
-    padding: 12px;
-    border-radius: 10px;
-    border: 1px solid #2f2f35;
-    background: #1a1a1d;
-    color: white;
-    font-size: 15px;
-    transition: 0.3s;
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #2f2f35;
+  color: white;
+  border-radius: 10px;
+  background: #1a1a1d;
+  transition: 0.3s;
+  font-size: 15px;
 }
 
 input:focus {
-    border-color: #6366f1;
-    box-shadow: 0 0 8px #6366f1;
-    outline: none;
-}
+  box-shadow: 0 0 8px #6366f1;
 
-/* ===== BUTTON UTAMA ===== */
+  border-color: #6366f1;
+}
 button[type="submit"] {
-    width: 100%;
-    padding: 12px;
-    border-radius: 10px;
-    border: none;
-    background: linear-gradient(90deg, #4f46e5, #6d28d9);
-    color: white;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.25s;
-    margin-top: 10px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #4f46e5, #6d28d9);
+  font-size: 16px;
+  transition: 0.25s;
+  cursor: pointer;
+  margin-top: 10px;
 }
 
 button[type="submit"]:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 0 15px rgba(99, 102, 241, 0.6);
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.6);
 }
 
-/* ===== BUTTON LOGIN PROVIDER ===== */
 button svg {
-    margin-right: 7px;
+  margin-right: 7px;
 }
 
 #kontak button:not([type="submit"]) {
-    margin-top: 10px;
-    width: 100%;
-    padding: 12px;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    background: #1a1a1d;
-    color: #ddd;
-    border: 1px solid #2b2b31;
-    cursor: pointer;
-    transition: 0.3s;
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  display: flex;
+
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+
+  background: #1a1a1d;
+  border: 1px solid #2b2b31;
+  color: #ddd;
+  gap: 6px;
+  transition: 0.3s;
+  cursor: pointer;
 }
 
 #kontak button:not([type="submit"]):hover {
-    background: #232326;
-    border-color: #3b3b45;
+  border-color: #3b3b45;
+  background: #232326;
 }
-
-/* ===== FORGOT PASSWORD ===== */
 #kontak p {
-    margin-top: 12px;
-    text-align: center;
-    font-size: 14px;
-    color: #8a8a92;
-    cursor: pointer;
+  margin-top: 12px;
+  font-size: 14px;
+
+  text-align: center;
+  color: #8a8a92;
+  cursor: pointer;
 }
 
 #kontak p:hover {
-    color: #b5b5bc;
+  color: #b5b5bc;
 }
-
-/* ===== FADE IN ANIMATION ===== */
 @keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
-/* Container opsional */
 .form-group {
-    margin-bottom: 15px;
-    display: flex;
-    flex-direction: column;
+  margin-bottom: 15px;
+  flex-direction: column;
+  display: flex;
 }
 
-/* Label */
 label {
-    color: #e0e0e0;
-    font-weight: 500;
-    margin-bottom: 6px;
-    font-size: 15px;
+  color: #e0e0e0;
+  font-size: 15px;
+  margin-bottom: 6px;
+  font-weight: 500;
 }
 
-/* Select box */
 select {
-    background: #1a1a1a;
-    color: #ffffff;
-    padding: 12px;
-    border-radius: 10px;
-    border: 1px solid #333;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.25s ease;
-    outline: none;
-    appearance: none; /* Hilangkan default arrow */
-    background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
-    background-repeat: no-repeat;
-    background-position: right 12px center;
-    background-size: 20px;
+  color: #ffffff;
+  padding: 12px;
+
+  border-radius: 10px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  font-size: 15px;
+  cursor: pointer;
+
+  background-position: right 12px center;
+  transition: 0.25s ease;
+  outline: none;
+  background-size: 20px;
+  background-repeat: no-repeat;
 }
 
-/* Hover */
 select:hover {
-    border-color: #555;
+  border-color: #555;
 }
 
-/* Focus (klik) */
 select:focus {
-    border-color: #6a5acd;
-    box-shadow: 0 0 8px #6a5acd;
+  border-color: #6a5acd;
+  box-shadow: 0 0 8px #6a5acd;
 }

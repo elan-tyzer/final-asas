@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Poppins", Arial, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
@@ -10,7 +10,6 @@ body {
   color: #eaeaea;
   padding: 20px;
 }
-
 
 nav {
   display: flex;
@@ -78,7 +77,6 @@ nav svg:hover {
   color: #45d3ff;
 }
 
-
 .card {
   background: #16171f;
   border: 1px solid rgba(255, 255, 255, 0.06);
@@ -106,7 +104,6 @@ nav svg:hover {
   color: #eaeaea;
   font-size: 1.1rem;
 }
-
 
 .table {
   margin-top: 20px;
@@ -142,7 +139,6 @@ tr:hover td {
   background: #242632;
 }
 
-
 .card .tables-wrapper {
   display: flex;
   gap: 24px;
@@ -152,7 +148,6 @@ tr:hover td {
 .tables-wrapper .table {
   flex: 1;
 }
-
 
 @media (max-width: 750px) {
   nav div {
@@ -168,15 +163,15 @@ tr:hover td {
   }
 }
 footer {
-    background: #1b2a41;
-    color: #e6e6e6;
-    text-align: center;
-    padding: 18px 0;
-    font-size: 15px;
-    margin-top: 40px;
-    border-top: 2px solid #4e6e9c;
+  background: #1b2a41;
+  color: #e6e6e6;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 15px;
+  margin-top: 40px;
+  border-top: 2px solid #4e6e9c;
 }
 
 footer p {
-    margin: 0;
+  margin: 0;
 }
